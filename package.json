@@ -13,7 +13,8 @@
             "packages/happy-agent",
             "packages/happy-cli",
             "packages/happy-server",
-            "packages/happy-wire"
+            "packages/happy-wire",
+            "packages/happy-worker"
         ],
         "nohoist": [
             "**/zod",
