@@ -1,0 +1,25 @@
+name = "happy-worker"
+main = "src/index.ts"
+compatibility_date = "2024-09-03"
+
+[[durable_objects.bindings]]
+name = "USER_DO"
+class_name = "UserDO"
+
+[[durable_objects.bindings]]
+name = "PAIRING_DO"
+class_name = "PairingDO"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["UserDO", "PairingDO"]
+
+[[r2_buckets]]
+binding = "FILES_BUCKET"
+bucket_name = "happy-files"
+
+[observability]
+enabled = true
+
+[preview]
+durable_object_sqlite = true
